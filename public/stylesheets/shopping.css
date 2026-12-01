@@ -1,0 +1,39 @@
+body {
+  background-color: var(--color-shopping-bg);
+  color: var(--color-text-light);
+}
+
+.card {
+  background-color: var(--color-card-bg);
+  color: var(--color-text-dark);
+  margin-bottom: 20px;
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+.hidden {
+  display: none;
+}
+
+.quantities {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 10px;
+  gap: 5px;
+}
+
+.quantities button,
+.addBtn {
+  font-size: 18px;
+  text-align: center;
+  line-height: 1;
+  background-color: var(--color-btn-surface);
+  cursor: pointer;
+}
+
+a {
+  color: var(--color-link-light);
+}

@@ -1,0 +1,8 @@
+body {
+  background-color: var(--color-profile-bg);
+  color: var(--color-text-light);
+}
+
+a {
+  color: var(--color-link-light);
+}

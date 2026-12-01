@@ -1,0 +1,29 @@
+<!--Riddhi Patel, Meaghan Frates, Narmeen Salib, Khali Bouyer-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping App - Shopping Page</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/stylesheets/theme.css">
+  <link rel="stylesheet" href="/stylesheets/shopping.css">
+</head>
+<body>
+  <p><a href="/home">Back to Home</a></p>
+  <h1>Shopping Page</h1>
+  <p>Welcome to the shopping page! Here you can browse and purchase items from our store.</p>
+  <p>Click on an item to add it to your shopping cart.</p>
+  <p>Once you're ready to checkout, click the "Checkout" button below.</p>
+  <div class="mb-4">
+    <button id="checkout" class="btn btn-light">Checkout</button>
+    <span id="cartStatus" class="ms-3">Cart: 0 items ($0.00)</span>
+  </div>
+
+  <div class="container">
+    <div id="products" class="row"></div>
+  </div>
+
+  <script type="module" src="/javascripts/shoppingPage.js"></script>
+</body>
+</html>

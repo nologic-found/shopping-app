@@ -1,0 +1,75 @@
+import { catalog } from './catalog.js';
+
+const cart = {};
+const container = document.getElementById('products');
+const cartStatus = document.getElementById('cartStatus');
+
+function updateCartSummary() {
+  let totalItems = 0;
+  let totalPrice = 0;
+  Object.entries(cart).forEach(([idx, qty]) => {
+    totalItems += qty;
+    totalPrice += catalog[idx].price * qty;
+  });
+  const label = totalItems === 1 ? 'item' : 'items';
+  cartStatus.textContent = `Cart: ${totalItems} ${label} ($${totalPrice.toFixed(2)})`;
+}
+
+function createProductCard(item, idx) {
+  let selectedQty = 1;
+  const col = document.createElement('div');
+  col.className = 'col-md-2';
+  col.innerHTML = `
+    <div class="card">
+      <img src="${item.img}" class="card-img-top" alt="${item.title}">
+      <div class="card-body">
+        <h5 class="card-title">${item.title}</h5>
+        <p class="card-text">$${item.price.toFixed(2)}</p>
+        <div class="quantities mb-2">
+          <button class="decBtn">-</button>
+          <span class="quantityValue">1</span>
+          <button class="incBtn">+</button>
+        </div>
+        <div>
+          <button class="addBtn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  `;
+
+  const card = col.querySelector('.card');
+  const qtyVal = card.querySelector('.quantityValue');
+
+  card.querySelector('.decBtn').addEventListener('click', () => {
+    if (selectedQty > 1) {
+      selectedQty -= 1;
+      qtyVal.textContent = selectedQty;
+    }
+  });
+
+  card.querySelector('.incBtn').addEventListener('click', () => {
+    selectedQty += 1;
+    qtyVal.textContent = selectedQty;
+  });
+
+  card.querySelector('.addBtn').addEventListener('click', () => {
+    cart[idx] = (cart[idx] || 0) + selectedQty;
+    updateCartSummary();
+    selectedQty = 1;
+    qtyVal.textContent = selectedQty;
+  });
+
+  return col;
+}
+
+catalog.forEach((item, idx) => container.appendChild(createProductCard(item, idx)));
+
+document.getElementById('checkout').addEventListener('click', () => {
+  const selected = Object.entries(cart).map(([idx, quantity]) => ({
+    title: catalog[idx].title,
+    price: catalog[idx].price,
+    quantity
+  }));
+  localStorage.setItem('shoppingCart', JSON.stringify(selected));
+  window.location.href = '/checkout';
+});

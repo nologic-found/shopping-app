@@ -1,0 +1,20 @@
+export const catalog = [
+  { title: "Grapes", price: 6.99, img: "https://images.albertsons-media.com/is/image/ABS/960564035-C1N1?$ng-ecom-pdp-desktop$&defaultImage=Not_Available" },
+  { title: "Roses", price: 12.99, img: "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTxshChzC17IWk5-u7QEqMzyBch6XCpUPrq0LymJt_vW3qnkeCvi0fjFuQKZ-CVVw5281_YMbRv8ngCzsP2_YJ9A5vYJGJWU0jDWtECrYg5TFbNRusUO8bcew&usqp=CAc" },
+  { title: "Coffee Ice Cream", price: 9.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxpTQGquebxktLZmWSIO9eLBYlETmeFhuQIdIpkNF2pQ&s=10" },
+  { title: "Strawberries", price: 3.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfhwIKFF2arsTlUVDjv1tNHtbtjpvWBiHpXV-oVchJYw&s=10" },
+  { title: "Sunny D Orange Juice", price: 2.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGk2gncjVXVrOlyDNDoT-8y-8h41eGj_bn0H-Qoe2i7w&s=10" },
+  { title: "Apple Juice", price: 4.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2I-a5ukG90VtoJa5COA1eBmrogDs3RCEjzlBbhbCseQ&s=10" },
+  { title: "Fruity Pebbles", price: 4.29, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoEjGCnoRWCN1MtEoQUz-verecQlteN5YvLd4w6XH7-A&s=10" },
+  { title: "Whole Milk", price: 3.39, img: "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSbScgoT9ASkdfRpr8DlouhrezG5sxt2-ijnL8_FWSA_lRdL29wznklYz680WSoYdw35E3CVi1fwSIjDUIl0Jw0LYPu6m3s6PG6UlMyRAILq7ADZ1ojOd3tbYFzslZnmuZA-hSxBQ&usqp=CAc" },
+  { title: "Pancakes", price: 2.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmucw5kzMYsIU8LkPwCbvgWFfkj_r1Gg8AqOHCYSUPfw&s=10" },
+  { title: "Raspberries", price: 7.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvjwl3tMg1NluZVCmcim00rwrotywfYIuel2BVLdMxoA&s=10" },
+  { title: "Kraft Mac and Cheese", price: 5.49, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1E7sgm5bshY8DazoTKgjXHtQQB6Hi7bxeotQOCkfI_g&s=10" },
+  { title: "Cream Cheese", price: 4.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQInkZNiaGdGxbVisPKktlquoe51Y2cnfP7LndysjndQ&s=10" },
+  { title: "Eggs", price: 2.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGOXJohINXPKzAxZyhTntDNYYabdUUpXTqFSwTqtfrGQ&s=10" },
+  { title: "Carrots", price: 2.49, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4JWc5ehxbZczdUrxiwECFjoB3xBPgUzJjXlrTkYjs7g&s=10" },
+  { title: "Eggos", price: 3.99, img: "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQb9QE1S3lk_vN7JtI2gCEl8Hs99ntV9mQ-P-prU2rT2OK9MX9eBFzWgcMwZGEVRVF_AyvNRQtAuGpzcYa-Pwk-uwWufO1tqo3wQJDtDJgSuI_ITBDNtiu4U7aiVj2i6g&usqp=CAc" },
+  { title: "Smart Water", price: 22.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmouf1s0cGJyNIZapWf5O8C9FD4Doc901RHv2FKSanhA&s=10" },
+  { title: "Chocolate Croissant", price: 5.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2jd7PmIy1P4qFiHCvG3kwgBVgDgniqPyDLPp-fAPGDg&s=10" },
+  { title: "Everything Bagels", price: 5.49, img: "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT1IhEzU4h8ZrSRFdQKG_HNdg0wG4MIHqV0VtHEmfagp8LIz4lFg3t00-82M2pkV6_nq0ZdN3-h6HdhFYtFYV1ZrLmwF7ftH4vpH4SB_GouBNj91F2aEgrozUI3uC5ZXra59BHdyYI&usqp=CAc" }
+];

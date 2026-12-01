@@ -1,0 +1,23 @@
+body {
+  background-color: var(--color-home-bg);
+}
+
+.nav-btn {
+  color: var(--color-text-dark);
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#edit {
+  background-color: var(--color-btn-edit);
+}
+
+#goShop {
+  background-color: var(--color-btn-shop);
+}
+
+#userProfile {
+  background-color: var(--color-btn-profile);
+}
