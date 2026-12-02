@@ -1,3 +1,7 @@
+### Todo
+- Add user logi
+- Polish ui
+
 ### Ai use
 Here's where Ai helped.
 
