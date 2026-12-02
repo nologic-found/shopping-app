@@ -1,4 +1,4 @@
-import { getJSON, postJSON } from './api.js';
+import { getJSON, postJSON } from './fetchHelper.js';
 
 const input = document.getElementById('input');
 const qtyInput = document.getElementById('qty');

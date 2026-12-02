@@ -3,12 +3,12 @@ var path = require('path');
 var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 
-// add this line BEFORE var indexRouter = require('./routes/index');
+// add this line BEFORE requiring routes
 var env = require('dotenv').config();
 
-var indexRouter = require('./routes/index');
-var itemsRouter = require('./routes/items'); // new for shopping items
-var profileRouter = require('./routes/profile'); // new for user profile
+var pageRouter = require('./routes/pageRoutes'); // new for HTML page routes
+var listApiRouter = require('./routes/listApi'); // new for shopping list API
+var profileApiRouter = require('./routes/profileApi'); // new for user profile API
 
 var app = express();
 
@@ -18,8 +18,8 @@ app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
-app.use('/', indexRouter);
-app.use('/', itemsRouter);
-app.use('/api/profile', profileRouter);
+app.use('/', pageRouter);
+app.use('/', listApiRouter);
+app.use('/api/profile', profileApiRouter);
 
 module.exports = app;

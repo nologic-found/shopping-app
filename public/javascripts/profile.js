@@ -1,4 +1,4 @@
-import { getJSON, postJSON } from './api.js';
+import { getJSON, postJSON } from './fetchHelper.js';
 
 const usernameEl = document.getElementById('username');
 const useremailEl = document.getElementById('useremail');

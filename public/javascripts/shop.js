@@ -1,4 +1,4 @@
-import { catalog } from './catalog.js';
+import { catalog } from './productsData.js';
 
 const cart = {};
 const container = document.getElementById('products');

@@ -1,7 +1,7 @@
 // Code to navigate to each subsystem page
 const routes = {
   edit: '/list',
-  goShop: '/shopping',
+  goShop: '/shop',
   userProfile: '/profile'
 };
 

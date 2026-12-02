@@ -3,11 +3,12 @@ var path = require('path');
 var router = express.Router();
 
 const pageMap = {
-  '/': 'shoppingHomePage.html',
-  '/home': 'shoppingHomePage.html',
-  '/list': 'shoppingList.html',
-  '/shopping': 'shoppingPage.html',
-  '/profile': 'userProfile.html',
+  '/': 'home.html',
+  '/home': 'home.html',
+  '/list': 'list.html',
+  '/shop': 'shop.html',
+  '/shopping': 'shop.html',
+  '/profile': 'profile.html',
   '/checkout': 'checkout.html'
 };
 

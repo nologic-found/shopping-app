@@ -1,5 +1,5 @@
 var express = require('express');
-var pool = require('../db/pool');
+var pool = require('../db/postgresPool');
 var router = express.Router();
 
 // Display all shopping lists and their owners
@@ -14,7 +14,7 @@ router.get('/api/lists', async function(req, res, next) {
     `);
     res.json(result.rows);
   } catch (err) {
-    console.log("items.js: sql error");
+    console.log("listApi.js: sql error");
     next(err); // throw error
   }
 });
@@ -29,7 +29,7 @@ router.get('/api/items', async function(req, res, next) {
     );
     res.json(result.rows);
   } catch (err) {
-    console.log("items.js: sql error");
+    console.log("listApi.js: sql error");
     next(err); // throw error
   }
 });

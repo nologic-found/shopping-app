@@ -1,5 +1,5 @@
 var express = require('express');
-var pool = require('../db/pool');
+var pool = require('../db/postgresPool');
 var router = express.Router();
 
 /* GET user profile. */
