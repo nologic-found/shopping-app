@@ -1,3 +1,4 @@
+/* Central theme variables so look and feel can be updated in one place */
 :root {
   --font-family-base: sans-serif;
 
@@ -12,9 +13,9 @@
   --color-checkout-bg: rgb(255, 182, 193);
 
   --color-card-bg: rgb(186, 221, 252);
-  --color-btn-edit: rgb(255, 182, 193);
-  --color-btn-shop: rgb(144, 238, 144);
-  --color-btn-profile: rgb(255, 218, 185);
+  --color-btn-edit: rgb(255, 182, 193); /* Light pink */
+  --color-btn-shop: rgb(144, 238, 144); /* Light green */
+  --color-btn-profile: rgb(255, 218, 185); /* Peach */
   --color-btn-surface: #f0f0f0;
 }
 

@@ -18,19 +18,28 @@ function renderProfile(user) {
 }
 
 async function loadProfile() {
-  const user = await getJSON('/api/profile?userId=1');
-  renderProfile(user);
+  try {
+    const user = await getJSON('/api/profile?userId=1');
+    renderProfile(user);
+  } catch (error) {
+    console.error('There was a problem with the fetch operation:', error);
+  }
 }
 
+// Code to save the user's profile information
 async function saveProfile() {
-  const updated = await postJSON('/api/profile', {
-    userId: 1,
-    name: nameInput.value.trim(),
-    email: emailInput.value.trim(),
-    phone: phoneInput.value.trim()
-  });
-  renderProfile(updated);
-  savedEl.textContent = 'Profile information saved successfully!';
+  try {
+    const updated = await postJSON('/api/profile', {
+      userId: 1,
+      name: nameInput.value.trim(),
+      email: emailInput.value.trim(),
+      phone: phoneInput.value.trim()
+    });
+    renderProfile(updated);
+    savedEl.textContent = 'Profile information saved successfully!';
+  } catch (error) {
+    console.error('There was a problem with the fetch operation:', error);
+  }
 }
 
 document.getElementById('saveProfile').addEventListener('click', saveProfile);

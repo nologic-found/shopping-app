@@ -1,21 +1,25 @@
-const express = require('express');
-const pool = require('../db/pool');
-const router = express.Router();
+var express = require('express');
+var pool = require('../db/pool');
+var router = express.Router();
 
-router.get('/', async (req, res, next) => {
+/* GET user profile. */
+router.get('/', async function(req, res, next) {
   const userId = parseInt(req.query.userId, 10) || 1;
   try {
+    // pool object enables issuing SQL queries
     const result = await pool.query(
       'SELECT user_id, name, email, phone FROM shopping_users WHERE user_id = $1',
       [userId]
     );
     res.json(result.rows[0] || {});
   } catch (err) {
-    next(err);
+    console.log("unable to query SELECT");
+    next(err); // throw error
   }
 });
 
-router.post('/', async (req, res, next) => {
+/* UPDATE user profile. */
+router.post('/', async function(req, res, next) {
   const userId = parseInt(req.body.userId, 10) || 1;
   const { name, email, phone } = req.body;
   try {
@@ -25,7 +29,8 @@ router.post('/', async (req, res, next) => {
     );
     res.json(result.rows[0]);
   } catch (err) {
-    next(err);
+    console.log("unable to query UPDATE");
+    next(err); // throw error
   }
 });
 

@@ -3,11 +3,12 @@ var path = require('path');
 var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 
-require('dotenv').config();
+// add this line BEFORE var indexRouter = require('./routes/index');
+var env = require('dotenv').config();
 
 var indexRouter = require('./routes/index');
-var itemsRouter = require('./routes/items');
-var profileRouter = require('./routes/profile');
+var itemsRouter = require('./routes/items'); // new for shopping items
+var profileRouter = require('./routes/profile'); // new for user profile
 
 var app = express();
 

@@ -4,6 +4,7 @@ const cart = {};
 const container = document.getElementById('products');
 const cartStatus = document.getElementById('cartStatus');
 
+// Update cart summary only when Add to Cart is clicked
 function updateCartSummary() {
   let totalItems = 0;
   let totalPrice = 0;
@@ -15,6 +16,7 @@ function updateCartSummary() {
   cartStatus.textContent = `Cart: ${totalItems} ${label} ($${totalPrice.toFixed(2)})`;
 }
 
+// Create each product card with independent quantity state
 function createProductCard(item, idx) {
   let selectedQty = 1;
   const col = document.createElement('div');

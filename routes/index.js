@@ -1,6 +1,6 @@
-const express = require('express');
-const path = require('path');
-const router = express.Router();
+var express = require('express');
+var path = require('path');
+var router = express.Router();
 
 const pageMap = {
   '/': 'shoppingHomePage.html',
@@ -11,8 +11,9 @@ const pageMap = {
   '/checkout': 'checkout.html'
 };
 
+/* GET home page and app pages. */
 Object.entries(pageMap).forEach(([route, file]) => {
-  router.get(route, (req, res) => {
+  router.get(route, function(req, res) {
     res.sendFile(path.join(__dirname, '..', 'public', file));
   });
 });

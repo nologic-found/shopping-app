@@ -1,3 +1,4 @@
+// Render selected cart items from localStorage and clear cart after checkout
 const items = JSON.parse(localStorage.getItem('shoppingCart') || '[]');
 const summary = document.getElementById('summary');
 
