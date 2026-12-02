@@ -1,6 +1,7 @@
 ### Todo
-- Add user logi
-- Polish ui
+- Add user login and Authentication: Nermeen
+- Make it look more modern: Nermeen
+- work with mobile interface: Brad
 
 ### Ai use
 Here's where Ai helped.

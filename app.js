@@ -1,6 +1,6 @@
 var express = require('express');
 var path = require('path');
-var cookieParser = require('cookie-parser');
+var cookieParser = require('cookie-parser'); // not using that yet
 var logger = require('morgan');
 
 // add this line BEFORE requiring routes
