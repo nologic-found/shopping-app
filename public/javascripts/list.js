@@ -6,7 +6,7 @@ const list = document.getElementById('list');
 const listSelect = document.getElementById('listSelect');
 
 function createItemElement(item) {
-  const li = document.createElement('li');
+  const li= document.createElement('li');
   li.textContent = `${item.item_name} (x${item.quantity})`;
   if (item.is_purchased) li.classList.add('bought');
 

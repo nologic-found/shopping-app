@@ -1,4 +1,4 @@
-import { catalog } from './productsData.js';
+import {products as catalog } from './products.js';
 
 const cart = {};
 const container = document.getElementById('products');
@@ -17,10 +17,10 @@ function updateCartSummary() {
 }
 
 // Create each product card with independent quantity state
-function createProductCard(item, idx) {
+function createProductCard(item, idx) { 
   let selectedQty = 1;
   const col = document.createElement('div');
-  col.className = 'col-md-2';
+  col.className = 'col-6 col-md-4 col-lg-3 mb-3';
   col.innerHTML = `
     <div class="card">
       <img src="${item.img}" class="card-img-top" alt="${item.title}">

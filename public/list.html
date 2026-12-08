@@ -8,7 +8,6 @@
   <link rel="stylesheet" href="/stylesheets/list.css">
 </head>
 <body>
-  <p><a href="/home">Back to Home</a></p>
   <h1>Shopping list</h1>
 
   <label for="listSelect">List: </label>
@@ -17,9 +16,11 @@
 
   <input id="input" placeholder="Add an item">
   <input id="qty" type="number" min="1" value="1" style="width: 60px;">
-  <button id="add">Add</button>
+  <button id="add">Add to List</button>
   <p><small>Click an item to mark purchased, double-click to delete.</small></p>
   <ul id="list"></ul>
+  <a href="home.html">Back to Home</a>
+  
 
   <!-- Load our JavaScript module. -->
   <script type="module" src="/javascripts/list.js"></script>

@@ -1,4 +1,4 @@
-export const catalog = [
+export const products = [
   { title: "Grapes", price: 6.99, img: "https://images.albertsons-media.com/is/image/ABS/960564035-C1N1?$ng-ecom-pdp-desktop$&defaultImage=Not_Available" },
   { title: "Roses", price: 12.99, img: "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTxshChzC17IWk5-u7QEqMzyBch6XCpUPrq0LymJt_vW3qnkeCvi0fjFuQKZ-CVVw5281_YMbRv8ngCzsP2_YJ9A5vYJGJWU0jDWtECrYg5TFbNRusUO8bcew&usqp=CAc" },
   { title: "Coffee Ice Cream", price: 9.99, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxpTQGquebxktLZmWSIO9eLBYlETmeFhuQIdIpkNF2pQ&s=10" },

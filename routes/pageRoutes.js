@@ -2,8 +2,15 @@ var express = require('express');
 var path = require('path');
 var router = express.Router();
 
+
+router.get('/', function(req, res) {
+    if (req.user) {
+        return res.redirect('/home');
+    }
+    res.redirect('/users/login');
+});
+
 const pageMap = {
-  '/': 'home.html',
   '/home': 'home.html',
   '/list': 'list.html',
   '/shop': 'shop.html',

@@ -1,27 +1,65 @@
-/* Central theme variables so look and feel can be updated in one place */
 :root {
-  --font-family-base: sans-serif;
+    --font-family-base: Arial, sans-serif;
 
-  --color-text-dark: #000000;
-  --color-text-light: #ffffff;
-  --color-link-light: #9eeaf9;
+    --color-text-dark: #234164;
+    --color-text-light: #ffffff;
+    --color-link-light: #234164;
 
-  --color-home-bg: rgb(182, 214, 255);
-  --color-list-bg: lightpink;
-  --color-profile-bg: darkslategray;
-  --color-shopping-bg: rgb(58, 75, 100);
-  --color-checkout-bg: rgb(255, 182, 193);
+    --color-home-bg: #B6D6FF;
+    --color-list-bg: #B6D6FF;
+    --color-profile-bg: #B6D6FF;
+    --color-shopping-bg: #B6D6FF;
+    --color-checkout-bg: #B6D6FF;
 
-  --color-card-bg: rgb(186, 221, 252);
-  --color-btn-edit: rgb(255, 182, 193); /* Light pink */
-  --color-btn-shop: rgb(144, 238, 144); /* Light green */
-  --color-btn-profile: rgb(255, 218, 185); /* Peach */
-  --color-btn-surface: #f0f0f0;
+    --color-card-bg: #ffffff;
+
+    --color-btn-edit: #FFB6C1;
+    --color-btn-shop: #64B478;
+    --color-btn-profile: #E095FB;
+    --color-btn-checkout: #FF69B4;
+    --color-btn-surface: #f0f0f0;
+}
+
+* {
+    box-sizing: border-box;
 }
 
 body {
-  font-family: var(--font-family-base);
-  text-align: left;
-  margin: 40px auto;
-  padding: 0 16px;
+    font-family: var(--font-family-base);
+    background-color: var(--color-home-bg);
+    color: var(--color-text-dark);
+    margin: 0;
+    padding: 30px 20px;
 }
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+button {
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(0.95);
+}
+
+input, select {
+    font-size: 16px;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+a {
+    color: var(--color-text-dark);
+}
+

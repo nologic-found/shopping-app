@@ -1,0 +1,47 @@
+body {
+    background-color: #B6D6FF;
+    font-family: Arial, sans-serif;
+    color: #234164;
+    margin: 0;
+    padding: 20px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 15px;
+    background-color: transparent;
+}
+
+.form-signin {
+    width: 100%;
+    max-width: 400px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.form-signin .form-control {
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.form-signin button {
+    width: 100%;
+    background-color: #64B478;
+    color: #234164;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.checkbox {
+    margin: 15px 0;
+}
+
+#message {
+    color: #b91c1c;
+}

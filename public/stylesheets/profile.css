@@ -1,6 +1,6 @@
 body {
   background-color: var(--color-profile-bg);
-  color: var(--color-text-light);
+  color: var(--color-text-dark);
 }
 
 a {
