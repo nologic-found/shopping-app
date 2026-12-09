@@ -1,3 +1,49 @@
 body {
   background-color: var(--color-checkout-bg);
 }
+
+.checkout-card {
+  max-width: 480px;
+  background-color: var(--color-card-bg);
+  color: var(--color-text-dark);
+  padding: 24px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.payment-row {
+  display: flex;
+  gap: 12px;
+}
+
+.payment-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.payment-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+#placeOrderBtn {
+  background-color: var(--color-btn-checkout);
+  color: var(--color-text-dark);
+}
+
+#bypassPaymentBtn {
+  background-color: var(--color-btn-surface);
+  color: var(--color-text-dark);
+}
+
+.hidden {
+  display: none;
+}

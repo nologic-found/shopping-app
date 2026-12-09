@@ -10,9 +10,32 @@
 <body>
   <p><a href="/home">Back to Home</a></p>
   <h1>Checkout</h1>
-  <p>Thank you for shopping with us! Your order has been placed successfully.</p>
-  <p>You will receive a confirmation email shortly.</p>
-  <div id="summary"></div>
+
+  <div id="summary" class="checkout-card"></div>
+
+  <div id="paymentSection" class="checkout-card">
+    <h2>Payment Information</h2>
+    <p>Enter your payment info below, or skip to complete checkout without entering details.</p>
+    <form id="paymentForm" class="payment-form">
+      <input type="text" id="cardName" placeholder="Name on Card">
+      <input type="text" id="cardNumber" placeholder="Card Number">
+      <div class="payment-row">
+        <input type="text" id="cardExpiry" placeholder="MM/YY">
+        <input type="text" id="cardCvv" placeholder="CVV">
+      </div>
+      <div class="payment-actions">
+        <button type="submit" id="placeOrderBtn">Place Order</button>
+        <button type="button" id="bypassPaymentBtn">Skip Payment &amp; Place Order</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="confirmation" class="checkout-card hidden">
+    <h2>Order Confirmed</h2>
+    <p>Thank you for shopping with us! Your order has been placed successfully.</p>
+    <p>You will receive a confirmation email shortly.</p>
+    <p id="paymentStatus"></p>
+  </div>
 
   <!-- Load our JavaScript module. -->
   <script type="module" src="/javascripts/checkout.js"></script>
