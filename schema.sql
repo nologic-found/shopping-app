@@ -98,3 +98,6 @@ WHERE u.email = 'demo2-shopping@example.com'
       WHERE si.list_id = sl.list_id
         AND si.item_name = items.item_name
   );
+
+ALTER TABLE shopping_lists
+ADD COLUMN IF NOT EXISTS owner_id INTEGER REFERENCES users(id) ON DELETE CASCADE;
