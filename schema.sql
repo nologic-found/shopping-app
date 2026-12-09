@@ -101,3 +101,7 @@ WHERE u.email = 'demo2-shopping@example.com'
 
 ALTER TABLE shopping_lists
 ADD COLUMN IF NOT EXISTS owner_id INTEGER REFERENCES users(id) ON DELETE CASCADE;
+
+ALTER TABLE users
+ADD COLUMN IF NOT EXISTS email TEXT,
+ADD COLUMN IF NOT EXISTS phone TEXT;

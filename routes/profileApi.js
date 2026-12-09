@@ -2,14 +2,20 @@ var express = require('express');
 var pool = require('../db/postgresPool');
 var router = express.Router();
 
-/* GET user profile. */
-router.get('/', async function(req, res, next) {
-  const userId = parseInt(req.query.userId, 10) || 1;
+function requireAuth(req, res, next) {
+  if (!req.user) {
+    return res.status(401).json({ error: 'Authentication required' });
+  }
+  next();
+}
+
+/* GET logged-in user profile. */
+router.get('/', requireAuth, async function(req, res, next) {
   try {
     // pool object enables issuing SQL queries
     const result = await pool.query(
-      'SELECT user_id, name, email, phone FROM shopping_users WHERE user_id = $1',
-      [userId]
+      'SELECT id, username, fullname, prefer, email, phone FROM users WHERE id = $1',
+      [req.user.id]
     );
     res.json(result.rows[0] || {});
   } catch (err) {
@@ -18,16 +24,20 @@ router.get('/', async function(req, res, next) {
   }
 });
 
-/* UPDATE user profile. */
-router.post('/', async function(req, res, next) {
-  const userId = parseInt(req.body.userId, 10) || 1;
-  const { name, email, phone } = req.body;
+/* UPDATE logged-in user profile. */
+router.post('/', requireAuth, async function(req, res, next) {
+  const { fullname, prefer, email, phone } = req.body;
   try {
     const result = await pool.query(
-      'UPDATE shopping_users SET name = $1, email = $2, phone = $3 WHERE user_id = $4 RETURNING user_id, name, email, phone',
-      [name, email, phone || '', userId]
+      'UPDATE users SET fullname = $1, prefer = $2, email = $3, phone = $4 WHERE id = $5 RETURNING id, username, fullname, prefer, email, phone',
+      [fullname || '', prefer || '', email || '', phone || '', req.user.id]
     );
-    res.json(result.rows[0]);
+    const updated = result.rows[0];
+    if (updated) {
+      req.user.fullname = updated.fullname;
+      req.user.prefer = updated.prefer;
+    }
+    res.json(updated);
   } catch (err) {
     console.log("unable to query UPDATE");
     next(err); // throw error

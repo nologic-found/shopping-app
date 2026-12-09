@@ -56,8 +56,7 @@ function notLoggedIn(req, res, next) {
   if (!req.user) {
     next();
   } else {
-    let prefer = req.user.prefer;
-    res.redirect('/users/profile?name='+prefer);
+    res.redirect('/home');
   }
 }
 
@@ -76,15 +75,14 @@ router.post('/login',
   function(req, res, next) {
     let prefer = req.user.prefer;
     console.log("preferred Name: ", prefer);
-    res.redirect('/users/profile?name=' + prefer);
+    res.redirect('/home');
 });
 
 
 router.get('/signup',function(req, res) {
-  // If logged in, go to profile page
+  // If logged in, go to home page
   if(req.user) {
-    let prefer = req.user.prefer;
-    return res.redirect('/users/profile?name='+prefer);
+    return res.redirect('/home');
   }
   res.sendFile(path.join(__dirname,'..', 'public','signup.html'));
 });
