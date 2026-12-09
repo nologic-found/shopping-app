@@ -4,6 +4,7 @@
     --color-text-dark: #234164;
     --color-text-light: #ffffff;
     --color-link-light: #234164;
+    --color-error: #b91c1c;
 
     --color-home-bg: #B6D6FF;
     --color-list-bg: #B6D6FF;
@@ -62,4 +63,3 @@ input, select {
 a {
     color: var(--color-text-dark);
 }
-
