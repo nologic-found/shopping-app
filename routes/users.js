@@ -27,8 +27,14 @@ router.get('/logout', function(req, res, next){
       console.log("unable to logout:", err);
       return next(err);
     }
+    req.session.destroy(function(err) {
+      if (err) {
+        console.log("unable to destroy session:", err);
+        return next(err);
+      }
+      res.redirect('/users/login'); // Successful. redirect to login page
+    });
   });   //passport provide it
-  res.redirect('/home'); // Successful. redirect to localhost:3000/
 });
 
 
