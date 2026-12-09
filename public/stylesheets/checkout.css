@@ -2,13 +2,23 @@ body {
   background-color: var(--color-checkout-bg);
 }
 
+.checkout-container {
+  max-width: 580px;
+  margin: 0 auto;
+}
+
 .checkout-card {
-  max-width: 480px;
   background-color: var(--color-card-bg);
   color: var(--color-text-dark);
   padding: 24px;
-  border-radius: 12px;
-  margin-top: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px var(--color-shadow);
+  margin-bottom: 20px;
+}
+
+.checkout-card h2,
+.checkout-card h3 {
+  margin-top: 0;
 }
 
 .payment-form {
@@ -30,12 +40,14 @@ body {
 .payment-error {
   color: var(--color-error);
   font-weight: bold;
-  margin: 0;
+  margin: 0 0 8px;
 }
 
 #placeOrderBtn {
   background-color: var(--color-btn-checkout);
   color: var(--color-text-dark);
+  border: none;
+  margin-top: 6px;
 }
 
 #placeOrderBtn:disabled {

@@ -10,24 +10,28 @@
 <body>
   <p><a href="/home">Back to Home</a></p>
   <h1 id="profileHeading">Profile - Hello, User!</h1>
-  <p>Welcome to your user profile page! Here you can view and edit your personal information.</p>
+  <p class="page-subtitle">Welcome to your user profile page! Here you can view and edit your personal information.</p>
 
-  <h3 id="usernameDisplay">Username: </h3>
+  <div class="profile-container">
+    <div class="profile-card">
+      <h3 id="usernameDisplay" class="profile-username">Username: </h3>
 
-  <h3 id="username">First &amp; Last Name: </h3>
-  <input type="text" id="nameInput" placeholder="Mary Sue" /><br><br>
+      <h3 id="username" class="field-label">First &amp; Last Name: </h3>
+      <input type="text" id="nameInput" placeholder="Mary Sue" />
 
-  <h3 id="userprefer">Preferred Name: </h3>
-  <input type="text" id="preferInput" placeholder="Preferred Name" /><br><br>
+      <h3 id="userprefer" class="field-label">Preferred Name: </h3>
+      <input type="text" id="preferInput" placeholder="Preferred Name" />
 
-  <h3 id="useremail">Email Address: </h3>
-  <input type="email" id="emailInput" placeholder="user@domain" /><br><br>
+      <h3 id="useremail" class="field-label">Email Address: </h3>
+      <input type="email" id="emailInput" placeholder="user@domain" />
 
-  <h3 id="userphone">Phone Number: </h3>
-  <input id="phoneInput" name="phone number" type="tel" placeholder="123-456-7890" maxlength="14" /><br><br>
+      <h3 id="userphone" class="field-label">Phone Number: </h3>
+      <input id="phoneInput" name="phone number" type="tel" placeholder="123-456-7890" maxlength="14" />
 
-  <button id="saveProfile">Save Profile</button>
-  <h4 id="saved"></h4>
+      <button id="saveProfile">Save Profile</button>
+      <h4 id="saved"></h4>
+    </div>
+  </div>
 
   <!-- Load our JavaScript module. -->
   <script type="module" src="/javascripts/profile.js"></script>

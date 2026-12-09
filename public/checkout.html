@@ -11,27 +11,29 @@
   <p><a href="/home">Back to Home</a></p>
   <h1>Checkout</h1>
 
-  <div id="summary" class="checkout-card"></div>
+  <div class="checkout-container">
+    <div id="summary" class="checkout-card"></div>
 
-  <div id="paymentSection" class="checkout-card">
-    <h2>Payment Information</h2>
-    <p>Enter your payment details to place your order. Saved details will auto-fill next time.</p>
-    <p id="paymentError" class="payment-error"></p>
-    <form id="paymentForm" class="payment-form" novalidate>
-      <input type="text" id="cardName" placeholder="Name on Card" required>
-      <input type="text" id="cardNumber" placeholder="Card Number (13-19 digits)" required>
-      <div class="payment-row">
-        <input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5" required>
-        <input type="text" id="cardCvv" placeholder="CVV (3-4 digits)" maxlength="4" required>
-      </div>
-      <button type="submit" id="placeOrderBtn">Place Order</button>
-    </form>
-  </div>
+    <div id="paymentSection" class="checkout-card">
+      <h2>Payment Information</h2>
+      <p>Enter your payment details to place your order. Saved details will auto-fill next time.</p>
+      <p id="paymentError" class="payment-error"></p>
+      <form id="paymentForm" class="payment-form" novalidate>
+        <input type="text" id="cardName" placeholder="Name on Card" required>
+        <input type="text" id="cardNumber" placeholder="Card Number (13-19 digits)" required>
+        <div class="payment-row">
+          <input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5" required>
+          <input type="text" id="cardCvv" placeholder="CVV (3-4 digits)" maxlength="4" required>
+        </div>
+        <button type="submit" id="placeOrderBtn">Place Order</button>
+      </form>
+    </div>
 
-  <div id="confirmation" class="checkout-card hidden">
-    <h2>Order Confirmed</h2>
-    <p>Thank you for shopping with us! Your order has been placed successfully.</p>
-    <p>You will receive a confirmation email shortly.</p>
+    <div id="confirmation" class="checkout-card hidden">
+      <h2>Order Confirmed</h2>
+      <p>Thank you for shopping with us! Your order has been placed successfully.</p>
+      <p>You will receive a confirmation email shortly.</p>
+    </div>
   </div>
 
   <!-- Load our JavaScript module. -->
