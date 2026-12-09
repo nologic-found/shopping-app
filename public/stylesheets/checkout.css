@@ -48,6 +48,7 @@ body {
   color: var(--color-text-dark);
   border: none;
   margin-top: 6px;
+  width: 100%;
 }
 
 #placeOrderBtn:disabled {
@@ -57,4 +58,14 @@ body {
 
 .hidden {
   display: none;
+}
+
+@media (max-width: 576px) {
+  .checkout-card {
+    padding: 16px;
+  }
+
+  .payment-row {
+    flex-direction: column;
+  }
 }

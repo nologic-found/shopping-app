@@ -10,17 +10,19 @@
 </head>
 <body>
   <p><a href="/home">Back to Home</a></p>
-  <h1>Shopping Page</h1>
-  <p>Welcome to the shopping page! Here you can browse and purchase items from our store.</p>
-  <p>Click on an item to add it to your shopping cart.</p>
-  <p>Once you're ready to checkout, click the "Checkout" button below.</p>
-  <div class="mb-4">
-    <button id="checkout" class="btn btn-light">Checkout</button>
-    <span id="cartStatus" class="ms-3">Cart: 0 items ($0.00)</span>
+  <div class="shop-header">
+    <h1>Shopping Page</h1>
+    <p>Welcome to the shopping page! Here you can browse and purchase items from our store.</p>
+    <p>Click on an item to add it to your shopping cart.</p>
+    <p>Once you're ready to checkout, click the "Checkout" button below.</p>
+    <div class="checkout-bar">
+      <button id="checkout" class="btn">Checkout</button>
+      <span id="cartStatus">Cart: 0 items ($0.00)</span>
+    </div>
   </div>
 
   <div class="container">
-    <div id="products" class="row"></div>
+    <div id="products" class="row g-3"></div>
   </div>
 
   <!-- Load our JavaScript module. -->

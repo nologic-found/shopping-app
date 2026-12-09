@@ -3,55 +3,108 @@ body {
   color: var(--color-text-dark);
 }
 
+.shop-header {
+  max-width: 1140px;
+  margin: 0 auto 20px;
+}
+
+.checkout-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
 .card {
   height: 100%;
-  background-color: white; var(--color-card-bg);
+  background-color: var(--color-card-bg);
   color: var(--color-text-dark);
   border-radius: 12px;
   margin-bottom: 20px;
+  border: none;
+  box-shadow: 0 4px 15px var(--color-shadow);
 }
-.card-body{
+
+.card-body {
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px;
 }
+
 .card-img-top {
   height: 180px;
   object-fit: cover;
-  padding: 15px;
+  padding: 12px;
+  border-radius: 16px;
 }
 
 .hidden {
   display: none;
 }
+
 .addBtn {
-    background-color: #64B478;
-    font-weight: bold;
-    font-size: 14px;
-    border-radius: 8px;
-    width: 100%;
-    padding: 12px;
+  background-color: var(--color-btn-shop);
+  color: var(--color-text-dark);
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  width: 100%;
+  padding: 10px 12px;
+  cursor: pointer;
 }
 
 .quantities {
   display: inline-flex;
   align-items: center;
-  margin-top: 10px;
-  gap: 5px;
+  justify-content: center;
+  margin-top: 6px;
+  gap: 8px;
 }
 
-.quantities button,
-.addBtn {
-  font-size: 18px;
+.quantities button {
+  font-size: 16px;
   text-align: center;
   line-height: 1;
-  background-color: #E095FB;
-  padding: 0;
+  background-color: var(--color-btn-profile);
+  color: var(--color-text-dark);
+  border: none;
+  border-radius: 6px;
+  min-width: 34px;
+  height: 34px;
+  padding: 4px 10px;
   cursor: pointer;
 }
 
 #checkout {
-    background-color: #FF69B4;
-    font-weight: bold;
+  background-color: var(--color-btn-checkout);
+  color: var(--color-text-dark);
+  border: none;
+  font-weight: bold;
 }
+
+#cartStatus {
+  font-weight: bold;
+}
+
 a {
   color: var(--color-link-light);
+}
+
+@media (max-width: 576px) {
+  .card-img-top {
+    height: 130px;
+    padding: 8px;
+  }
+
+  .card-title {
+    font-size: 15px;
+  }
+
+  .checkout-bar #checkout {
+    width: 100%;
+  }
 }

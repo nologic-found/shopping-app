@@ -31,6 +31,7 @@ body {
   border: 1px solid var(--color-border);
   border-radius: 8px;
   font-size: 16px;
+  word-break: break-word;
 }
 
 .field-label {
@@ -57,4 +58,10 @@ body {
 
 a {
   color: var(--color-link-light);
+}
+
+@media (max-width: 576px) {
+  .profile-card {
+    padding: 16px;
+  }
 }

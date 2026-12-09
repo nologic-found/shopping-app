@@ -97,6 +97,7 @@ ul#list li {
   border-radius: 8px;
   font-size: 16px;
   user-select: none;
+  word-break: break-word;
 }
 
 ul#list li:hover {
@@ -106,4 +107,25 @@ ul#list li:hover {
 ul#list li.bought {
   text-decoration: line-through;
   opacity: 0.6;
+}
+
+@media (max-width: 576px) {
+  .list-card {
+    padding: 16px;
+  }
+
+  .grow-input {
+    flex: 1 1 100%;
+    min-width: 0;
+    width: 100%;
+  }
+
+  #createListBtn,
+  #renameListBtn {
+    width: 100%;
+  }
+
+  #add {
+    flex: 1;
+  }
 }

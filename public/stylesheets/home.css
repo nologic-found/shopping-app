@@ -3,9 +3,9 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: rgb(182, 214, 255);
-    color: #234164;
+    font-family: var(--font-family-base);
+    background-color: var(--color-home-bg);
+    color: var(--color-text-dark);
     margin: 0;
 }
 
@@ -15,7 +15,7 @@ body {
 }
 
 h1 {
-    font-size: 32px;
+    font-size: clamp(24px, 5vw, 32px);
     margin-bottom: 15px;
 }
 
@@ -57,22 +57,23 @@ h1 {
 }
 
 .pink {
-    background-color: rgb(255, 182, 193);
+    background-color: var(--color-btn-edit);
 }
 
 .green {
-    background-color: rgb(100, 180, 120);
+    background-color: var(--color-btn-shop);
 }
 
 .purple {
-    background-color: rgb(224, 149, 251);
+    background-color: var(--color-btn-profile);
 }
 
 .rose {
-    background-color: rgb(255, 105, 180);
+    background-color: var(--color-btn-checkout);
 }
+
 .logout {
-    color: #234164;
+    color: var(--color-text-dark);
     font-size: 16px;
     font-weight: bold;
     text-decoration: none;
@@ -81,4 +82,21 @@ h1 {
 
 .logout:hover {
     text-decoration: underline;
+}
+
+@media (max-width: 576px) {
+    .home-page {
+        padding: 24px 14px;
+    }
+
+    .menu {
+        gap: 14px;
+        margin-top: 24px;
+    }
+
+    .menu-button {
+        width: 100%;
+        font-size: 18px;
+        min-height: 58px;
+    }
 }

@@ -38,7 +38,7 @@ body {
 
 h1 {
     text-align: center;
-    font-size: 32px;
+    font-size: clamp(24px, 5vw, 32px);
     margin-bottom: 25px;
 }
 
@@ -50,6 +50,7 @@ button {
     border: 1px solid #aaa;
     border-radius: 8px;
     cursor: pointer;
+    max-width: 100%;
 }
 
 button:hover {
@@ -61,8 +62,19 @@ input, select {
     padding: 10px;
     border: 1px solid #aaa;
     border-radius: 6px;
+    max-width: 100%;
 }
 
 a {
     color: var(--color-text-dark);
+}
+
+@media (max-width: 576px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    h1 {
+        margin-bottom: 18px;
+    }
 }
