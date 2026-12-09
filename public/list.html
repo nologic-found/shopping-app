@@ -8,27 +8,35 @@
   <link rel="stylesheet" href="/stylesheets/list.css">
 </head>
 <body>
-  <h1>Shopping list</h1>
+  <p><a href="/home">Back to Home</a></p>
+  <h1>Shopping List</h1>
 
-  <div>
-    <input id="newListName" placeholder="New list name">
-    <button id="createListBtn">Create List</button>
+  <div class="list-container">
+    <div class="list-card">
+      <h2>Your Lists</h2>
+      <div class="row-group">
+        <input id="newListName" class="grow-input" placeholder="New list name">
+        <button id="createListBtn">Create List</button>
+      </div>
+      <div class="row-group">
+        <label for="listSelect" class="select-label">Active List:</label>
+        <select id="listSelect" class="grow-input"></select>
+        <button id="renameListBtn">Rename</button>
+      </div>
+      <p id="listMessage"></p>
+    </div>
+
+    <div class="list-card">
+      <h2>Items</h2>
+      <div class="row-group">
+        <input id="input" class="grow-input" placeholder="Add an item">
+        <input id="qty" class="qty-input" type="number" min="1" value="1">
+        <button id="add">Add to List</button>
+      </div>
+      <p class="list-hint">Click an item to mark purchased, double-click to delete.</p>
+      <ul id="list"></ul>
+    </div>
   </div>
-  <br>
-
-  <div>
-    <label for="listSelect">List: </label>
-    <select id="listSelect"></select>
-    <button id="renameListBtn">Rename List</button>
-  </div>
-  <p id="listMessage"></p>
-
-  <input id="input" placeholder="Add an item">
-  <input id="qty" type="number" min="1" value="1" style="width: 60px;">
-  <button id="add">Add to List</button>
-  <p><small>Click an item to mark purchased, double-click to delete.</small></p>
-  <ul id="list"></ul>
-  <a href="/home">Back to Home</a>
 
   <!-- Load our JavaScript module. -->
   <script type="module" src="/javascripts/list.js"></script>
