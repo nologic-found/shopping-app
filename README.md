@@ -13,7 +13,7 @@ we developed the shopping experience through product cards, qunatity controls an
 
 we extented the checkout process by adding a payment page, creating a complte shopping workflow.
 
-we tested interactions between pages, and investigated errors.
+we tested interactions between pages, valid acount opens the home page, invalid display an error message. Shopping list manages the user to add, update, and clear the list. Empty cart show message no items added yet.User profile allow the user to save name, email and phone number.ans saving display a confirmation message. Checkout page shows the order summary and navigate to payment.
 
 Main Features:
 User registeraton and login
@@ -27,4 +27,7 @@ Application workflow:
 
 login/signup --> Home page--> Shopping lsit--> Browse products-->Shopping cart-->Checkout-->Payment
 Users also can manage their profile from the home page.
+
+
+
 
