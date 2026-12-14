@@ -1,15 +1,30 @@
-### Todo
-- Add user login and Authentication: Nermeen
-- Make it look more modern: Nermeen
-- work with mobile interface: Brad
+Shopping List APP 
 
-### Ai use
-Here's where Ai helped.
+It is a web application designed to simplify everyday shop through organized shopping lists, products browsing, cart management, and personalized user profiles.
 
-- Spotting why CREATE TABLE IF NOT EXISTS users collided with an existing schema, why public/index.html blocked /, and why the shared count variable broke multi-item carts.
+The development journey:
 
-- Refactoring into Clean Modules: Separating one large routes/index.js and inline HTML scripts into db/pool.js, separate route files, api.js, catalog.js, and a single theme.css variable file.
+Starting with the frontend and expanding it into a full web app. our focus was on how the indifidual parts of a shopping website work together from the first screen a user sees to the final checkout step.
 
-- Designing Predictable Cart UX: Fixing the interaction between -/+ quantity selection, keeping Add to Cart visible, updating the cart summary only on Add to Cart, and passing the final cart cleanly to checkout.js.
+we established the initial pages, organized the structure, and established the navigation between the main screens.
 
+we improved the page layouts, centered buttons and added icons.
+we developed the shopping experience through product cards, qunatity controls and cart interactions.
+
+we extented the checkout process by adding a payment page, creating a complte shopping workflow.
+
+we tested interactions between pages, and investigated errors.
+
+Main Features:
+User registeraton and login
+Shopping list management
+Products browsing and quantity selection
+Shopping cart
+User profile
+Checkout and payment
+
+Application workflow:
+
+login/signup --> Home page--> Shopping lsit--> Browse products-->Shopping cart-->Checkout-->Payment
+Users also can manage their profile from the home page.
 
