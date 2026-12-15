@@ -1,4 +1,7 @@
+
 Shopping List APP 
+
+Render url: https://shopping-app-pp9b.onrender.com
 
 It is a web application designed to simplify everyday shop through organized shopping lists, products browsing, cart management, and personalized user profiles.
 
